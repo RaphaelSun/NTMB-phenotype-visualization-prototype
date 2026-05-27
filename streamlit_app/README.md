@@ -19,6 +19,7 @@ This directory contains a concise manuscript-support Streamlit prototype for the
 - `validation_outcomes.csv`: prospective validation raw event rates and notes for the simplified phenotype approximation
 - `benchmark_models.csv`: benchmark summary table for the common complete-case subset
 - `app_metadata.json`: small app-level metadata block used for labels and notes
+- `requirements.txt`: Python dependencies for Streamlit Community Cloud
 
 ## Run
 
@@ -30,4 +31,4 @@ python3 -m streamlit run /Users/sunyuyang/Desktop/xjtu/Project/Critical\ Care/ou
 
 - This is a research-facing prototype for manuscript support and demo use.
 - It is explicitly **not** intended for stand-alone clinical decision-making.
-- V2 remains intentionally light: local parameter files, no backend service, and minimal dependencies beyond `streamlit`, `pandas`, and `scipy`.
+- V2 remains intentionally light: local parameter files, no backend service, and minimal dependencies beyond `streamlit` and `pandas`.

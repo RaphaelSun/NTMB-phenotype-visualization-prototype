@@ -1,12 +1,11 @@
 from __future__ import annotations
 
 import json
-from math import sqrt
+from math import exp, sqrt
 from pathlib import Path
 
 import pandas as pd
 import streamlit as st
-from scipy.special import expit
 
 
 APP_DIR = Path(__file__).resolve().parent
@@ -193,7 +192,11 @@ def predict_score_risk(phenotype_binary: int, score_key: str, score_value: float
         + float(model["coef_phenotype_binary"]) * int(phenotype_binary)
         + float(model["coef_score_scaled"]) * score_scaled
     )
-    return float(expit(linear_predictor))
+    if linear_predictor >= 0:
+        z = exp(-linear_predictor)
+        return float(1 / (1 + z))
+    z = exp(linear_predictor)
+    return float(z / (1 + z))
 
 
 def risk_band(score_key: str, probability: float) -> str:

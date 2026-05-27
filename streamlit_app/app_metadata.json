@@ -1,0 +1,31 @@
+{
+  "version": "Streamlit Prototype V2",
+  "full_phenotype_variables": [
+    "Age",
+    "Male sex",
+    "Heart rate",
+    "Respiratory rate",
+    "Minimum systolic blood pressure",
+    "Urine output",
+    "Haemoglobin",
+    "Platelet count",
+    "Creatinine",
+    "INR",
+    "APTT",
+    "Fibrinogen",
+    "D-dimer",
+    "Thrombin time",
+    "AST",
+    "Lactate"
+  ],
+  "bedside_variables": [
+    "INR",
+    "APTT",
+    "Creatinine",
+    "Lactate"
+  ],
+  "tree_validation_accuracy": 0.7613636363636364,
+  "tree_validation_sensitivity": 0.975609756097561,
+  "tree_validation_specificity": 0.6962962962962963,
+  "deployment_note": "This is a manuscript-support research prototype, not a clinical decision-support device."
+}

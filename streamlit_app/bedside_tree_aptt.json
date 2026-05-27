@@ -1,0 +1,75 @@
+{
+  "node_id": 0,
+  "n_samples": 357,
+  "p1_rate": 0.49999999999999917,
+  "is_leaf": false,
+  "feature": "inr",
+  "feature_label": "INR",
+  "threshold": 1.7050000429153442,
+  "unit": "",
+  "left": {
+    "node_id": 1,
+    "n_samples": 276,
+    "p1_rate": 0.2890296117727482,
+    "is_leaf": false,
+    "feature": "cr",
+    "feature_label": "Creatinine",
+    "threshold": 129.8499984741211,
+    "unit": "umol/L",
+    "left": {
+      "node_id": 2,
+      "n_samples": 232,
+      "p1_rate": 0.13492450073063783,
+      "is_leaf": false,
+      "feature": "aptt",
+      "feature_label": "APTT",
+      "threshold": 56.89999961853027,
+      "unit": "s",
+      "left": {
+        "node_id": 3,
+        "n_samples": 202,
+        "p1_rate": 0.04960897856844358,
+        "is_leaf": true,
+        "predicted_class": 0
+      },
+      "right": {
+        "node_id": 4,
+        "n_samples": 30,
+        "p1_rate": 0.5130987033606773,
+        "is_leaf": true,
+        "predicted_class": 1
+      }
+    },
+    "right": {
+      "node_id": 5,
+      "n_samples": 44,
+      "p1_rate": 0.7246316948919178,
+      "is_leaf": true,
+      "predicted_class": 1
+    }
+  },
+  "right": {
+    "node_id": 6,
+    "n_samples": 81,
+    "p1_rate": 0.8547830822290798,
+    "is_leaf": false,
+    "feature": "lac",
+    "feature_label": "Lactate",
+    "threshold": 3.3600000143051147,
+    "unit": "mmol/L",
+    "left": {
+      "node_id": 7,
+      "n_samples": 35,
+      "p1_rate": 0.6134487618280651,
+      "is_leaf": true,
+      "predicted_class": 1
+    },
+    "right": {
+      "node_id": 8,
+      "n_samples": 46,
+      "p1_rate": 0.9584775086505191,
+      "is_leaf": true,
+      "predicted_class": 1
+    }
+  }
+}

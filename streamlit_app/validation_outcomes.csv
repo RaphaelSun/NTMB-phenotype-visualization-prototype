@@ -1,0 +1,4 @@
+outcome,outcome_label,n,events,high_n,high_events,high_rate,low_n,low_events,low_rate,odds_ratio,ci_low,ci_high,p_value,notes
+death28,28-day ICU death,162,4,70,4,0.05714285714285714,92,0,0.0,12.518796992481203,0.6626860490694556,236.49249649818856,0.033164453761938044,Only four validation deaths; directionally consistent but event-limited.
+hemostasis7_failure,7-day hemostasis failure,100,13,48,9,0.1875,52,4,0.07692307692307693,2.769230769230769,0.7923762992749374,9.678026791401539,0.1384790561765163,Hemostasis endpoint availability was lower than death and composite outcome availability.
+composite28_adverse,28-day composite adverse outcome,162,42,70,30,0.42857142857142855,92,12,0.13043478260869565,5.0,2.316080721455438,10.794097014153222,2.428761250837163e-05,Clearest validation separation for the simplified phenotype approximation.

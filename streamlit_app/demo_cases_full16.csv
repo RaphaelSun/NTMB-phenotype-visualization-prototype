@@ -1,0 +1,4 @@
+demo_label,phenotype_label,age,sex_male,hr_max,rr_max,sbp_min,urine,hb,plt,cr,inr,aptt,fib,ddimer,tt,ast,lac,apache_total,sofa_total,sofa2_total_imputed
+Demo 1: preserved lower-risk profile,P2_lower_risk,53.0,1.0,93.0,19.0,92.0,2600.0,86.0,97.0,67.0,1.24,38.1,1.84,3.21,16.7,16.0,1.8,10.0,9.0,3.0
+Demo 2: kidney-dysfunction high-risk profile,P1_high_risk,38.0,1.0,142.0,28.0,72.0,350.0,79.0,157.0,399.0,1.23,38.2,1.89,1.7,15.6,238.0,3.25,29.0,4.0,5.0
+Demo 3: hypoperfusion coagulopathy profile,P1_high_risk,67.0,0.0,127.0,20.0,75.0,1215.0,71.0,180.0,92.6,2.02,65.3,1.22,13.77,21.1,2131.0,20.0,30.0,12.0,1.0

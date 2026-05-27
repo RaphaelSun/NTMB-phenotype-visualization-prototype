@@ -1,0 +1,14 @@
+{
+  "intercept": -1.973526219714578,
+  "coef_phenotype_binary": 1.163166892073131,
+  "coef_apache_scaled": 0.9455495142547573,
+  "apache_mean": 18.73076923076923,
+  "apache_scale": 10.93356755173187,
+  "risk_quantiles": [
+    0.07199463767043536,
+    0.1795323576696748
+  ],
+  "training_n": 104,
+  "training_events": 20,
+  "training_event_rate": 0.19230769230769232
+}

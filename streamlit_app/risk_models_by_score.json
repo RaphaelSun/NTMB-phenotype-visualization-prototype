@@ -1,0 +1,71 @@
+{
+  "apache_total": {
+    "score_label": "APACHE II",
+    "model_name": "Phenotype + APACHE II",
+    "intercept": -1.973526219714578,
+    "coef_phenotype_binary": 1.163166892073131,
+    "coef_score_scaled": 0.9455495142547573,
+    "score_mean": 18.73076923076923,
+    "score_scale": 10.93356755173187,
+    "risk_quantiles": [
+      0.07199463767043536,
+      0.1795323576696748
+    ],
+    "training_n": 104,
+    "training_events": 20,
+    "training_event_rate": 0.19230769230769232,
+    "apparent_auc": 0.8916666666666666,
+    "cv_auc": 0.8782738095238095,
+    "cv_auc_ci_low": 0.8136268520566121,
+    "cv_auc_ci_high": 0.9390243902439024,
+    "input_min": 0.0,
+    "input_max": 100.0,
+    "input_step": 1.0
+  },
+  "sofa_total": {
+    "score_label": "SOFA",
+    "model_name": "Phenotype + SOFA",
+    "intercept": -2.0517017630890364,
+    "coef_phenotype_binary": 1.492755557979178,
+    "coef_score_scaled": 0.9924691540477815,
+    "score_mean": 6.9423076923076925,
+    "score_scale": 4.013982587532954,
+    "risk_quantiles": [
+      0.07364896728507705,
+      0.17742703409341393
+    ],
+    "training_n": 104,
+    "training_events": 20,
+    "training_event_rate": 0.19230769230769232,
+    "apparent_auc": 0.8279761904761904,
+    "cv_auc": 0.7952380952380952,
+    "cv_auc_ci_low": 0.6546412263914031,
+    "cv_auc_ci_high": 0.9143445905854428,
+    "input_min": 0.0,
+    "input_max": 24.0,
+    "input_step": 1.0
+  },
+  "sofa2_total_imputed": {
+    "score_label": "SOFA-2",
+    "model_name": "Phenotype + SOFA-2",
+    "intercept": -2.0079717959217684,
+    "coef_phenotype_binary": 1.4283003632272737,
+    "coef_score_scaled": 0.947586638153787,
+    "score_mean": 3.0288461538461537,
+    "score_scale": 2.1946470312366806,
+    "risk_quantiles": [
+      0.07927792401898834,
+      0.16957321617378102
+    ],
+    "training_n": 104,
+    "training_events": 20,
+    "training_event_rate": 0.19230769230769232,
+    "apparent_auc": 0.8514880952380953,
+    "cv_auc": 0.8327380952380953,
+    "cv_auc_ci_low": 0.7206006425620093,
+    "cv_auc_ci_high": 0.9256381961091648,
+    "input_min": 0.0,
+    "input_max": 24.0,
+    "input_step": 1.0
+  }
+}
